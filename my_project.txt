@@ -1,1 +1,2 @@
-Project version 1
+Project version 2
+Added new feature
